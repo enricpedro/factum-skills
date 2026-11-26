@@ -75,7 +75,9 @@ Studio shows two options. They are different strategies; never mix their logic.
   VIEWED videos, the biggest share of watch time, titles, thumbnails, descriptions and the About.
 - **Appeal mechanics.** About 21 days to appeal (7 for a scheduled suspension); decision within 14
   days. The video: under 5 minutes, unlisted, on the same channel, the channel URL in the first 30
-  seconds, about the channel AS A WHOLE and how it is made. It is judged on the channel's CURRENT
+  seconds, about the channel AS A WHOLE and how it is made. **Language:** narrated in a supported
+  language (Arabic, Bengali, English, French, Hindi, Indonesian, Japanese, Korean, Mandarin, Portuguese, Russian, Spanish, Thai, Turkish, Vietnamese), or with English subtitles that are not
+  auto-generated (checked 2026-11-26; German, Italian, Dutch, Polish and others are NOT on the list). It is judged on the channel's CURRENT
   state. Do not delete videos before appealing. The appeal video must stay on the channel. A failed
   appeal cannot be appealed again.
 - **The 90 days run from the SUSPENSION**, appeal or not: a failed appeal costs no reapply time.
@@ -200,13 +202,26 @@ every rejection type. It carries most weight on generic / repetitive and unsatis
 
 ## Reviewers abroad: language and plain words
 
-YouTube does not publish where reviewers sit or which language they work in, so build the kit for a
-reader who may not speak the channel's language, and may not have English as a first language.
+YouTube names the languages it reviews appeal videos in (Official facts: Arabic, Bengali, English, French, Hindi, Indonesian, Japanese, Korean, Mandarin, Portuguese, Russian, Spanish, Thai, Turkish, Vietnamese). Build the kit for a reader who may not
+speak the channel's language, and may not have English as a first language.
 
-- **Channel not in English:**
-  - The appeal video: the creator speaks the language they speak naturally (usually the channel's),
-    and the video gets an uploaded caption track in the other one (English, or the channel's
-    language), written from the appeal script, never auto-translated captions.
+- **The appeal video's language (a hard rule):** narration in a supported language, or English
+  subtitles that are not auto-generated. In practice:
+  - **Every appeal video gets an uploaded English caption file** (.srt), whatever the narration:
+    written from the appeal script, timed against the recording (Whisper can give the timings; the
+    words come from the script), read through once. It is the one track YouTube names as accepted in
+    every case. Auto-generated or auto-translated captions do not count.
+  - **Channel in a supported language** (Spanish, French, Portuguese, Japanese...): narrate in it if
+    the creator speaks it; if not, narrate in English. Either way, the English track above.
+  - **Channel in an unsupported language** (German, Italian, Dutch, Polish...): narrate in English
+    (or another supported language the creator speaks well), plus the English track. A narration in
+    the unsupported language with English subtitles is allowed but second best: the reviewer reads
+    instead of listening.
+  - **No more tracks than that.** At most one more: the channel's language, when it differs from the
+    narration and the creator can check it. Captions in all 15 languages add nothing YouTube asks for,
+    and each track repeats every claim of the appeal in a language nobody on the team can check: one
+    mistranslated claim is a false statement to YouTube.
+- **Channel not in English (the docs):**
   - Every reviewer doc opens with a short English summary (3 to 5 lines: what the doc is and what it
     shows); table headers in both languages. The episode scripts and the annotated script stay in the
     original language (they are the evidence); their summary says so.
@@ -687,7 +702,7 @@ the one-line description of the channel. Change ONLY that opening; keep the seve
 reorder the script around the argument.
 
 The Doc opens with a "Before you record" checklist (Step 0 findings as risks, disclosure, tab order,
-the real comment), every link it uses, and how to read it: CHAPTER lines, blue [SCREEN] cues naming the
+the real comment, the narration language and the English caption file, "Reviewers abroad"), every link it uses, and how to read it: CHAPTER lines, blue [SCREEN] cues naming the
 exact doc / file / timestamp, plain spoken text, red [CHECK] lines. The spoken text is short, plain,
 first person, never angry at the platform.
 

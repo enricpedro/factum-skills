@@ -22,8 +22,9 @@ repetitive content** or for **unsatisfying / off-putting content** (the last two
 - build a **Who does what** page: every production step split between you, your AI tools and your
   automation, with a dated record of each step a person really does, because "no visible human hand"
   is one of the most reported triggers
-- make the kit readable for a **reviewer in another country**: English captions and English summaries
-  for channels in other languages, and plain words in every doc
+- make the kit readable for a **reviewer in another country**: the appeal video in one of the 15
+  languages YouTube reviews appeals in, an English caption file on every appeal video, English
+  summaries on the docs of channels in other languages, and plain words in every doc
 - prepare the **media** you show on screen: voiceover MP3, frames, cards, a **layers demo** of your
   edit, a chapters-and-facts cut
 - suggest **new titles and thumbnail briefs** for your videos when your rejection is generic /
@@ -44,6 +45,16 @@ It works with any niche and any production method: video editor, AI video tool, 
 own automation. It never asks you to tell YouTube anything untrue.
 
 ## What's new
+
+**v1.2.1 (2026-11-26)**
+
+- **Reviewers abroad, by YouTube's own rule:** the appeal video must be narrated in one of 15 supported
+  languages (Arabic, Bengali, English, French, Hindi, Indonesian, Japanese, Korean, Mandarin,
+  Portuguese, Russian, Spanish, Thai, Turkish, Vietnamese) or carry English subtitles that are not
+  auto-generated. Every appeal video now gets an English caption file written from the script; a
+  channel in an unsupported language (German, Italian, Dutch, Polish...) is narrated in English. Docs
+  keep an English summary, the description comes in both languages, and every kit drops internal
+  jargon. Captions in all 15 languages are not added on purpose: nobody can check every claim in them.
 
 **v1.2.0 (2026-11-26)**
 
