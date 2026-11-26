@@ -19,6 +19,11 @@ repetitive content** or for **unsatisfying / off-putting content** (the last two
   (generic / repetitive) or 3 to 4 story arcs plus how you keep pictures, words and faces consistent
   (unsatisfying / off-putting), and an **annotated script** that shows every image and on-screen card
   on the line where it appears
+- build a **Who does what** page: every production step split between you, your AI tools and your
+  automation, with a dated record of each step a person really does, because "no visible human hand"
+  is one of the most reported triggers
+- make the kit readable for a **reviewer in another country**: English captions and English summaries
+  for channels in other languages, and plain words in every doc
 - prepare the **media** you show on screen: voiceover MP3, frames, cards, a **layers demo** of your
   edit, a chapters-and-facts cut
 - suggest **new titles and thumbnail briefs** for your videos when your rejection is generic /
@@ -39,6 +44,17 @@ It works with any niche and any production method: video editor, AI video tool, 
 own automation. It never asks you to tell YouTube anything untrue.
 
 ## What's new
+
+**v1.2.0 (2026-11-26)**
+
+- New **Who does what** doc and a 15-second beat in the appeal video, for every rejection type: each
+  step split between a person, AI tools and automation, with a dated record of the human steps. It
+  never makes the human part look bigger than it is; if it is thin, the skill tells you.
+- **Reviewers abroad:** channels in other languages get English captions on the appeal video, an
+  English summary on every doc and the description in both languages; every kit drops internal jargon.
+- The appeal now opens with **why the channel exists and who it is for**, in your own words.
+- "How to avoid it next time" adds one free habit: keep the record of each human step as you work, so
+  the next review finds it ready.
 
 **v1.1.1 (2026-11-20)**
 

@@ -1,6 +1,6 @@
 ---
 name: appeal-maker
-description: Handle a YouTube Partner Program rejection or suspension for reused content, generic / repetitive content, or unsatisfying / off-putting content (the inauthentic-content branches), in any niche and with any production method - pick the right route (appeal or edit-and-reapply), build the appeal video script plus every Google Doc and media file it shows (channel bible, production rules, episode docs, range grid, story arcs or comparison, annotated script with image and card placement, voiceover MP3, layers demo), and say how to avoid that rejection in future. Use when the user says a channel was rejected, suspended or demonetized for reused, generic/repetitive or unsatisfying/off-putting content, asks for an appeal, an appeal video, an appeal script, or "appeal maker".
+description: Handle a YouTube Partner Program rejection or suspension for reused content, generic / repetitive content, or unsatisfying / off-putting content (the inauthentic-content branches), in any niche and with any production method - pick the right route (appeal or edit-and-reapply), build the appeal video script plus every Google Doc and media file it shows (channel bible, production rules, episode docs, range grid, story arcs or comparison, a who-does-what roles map, annotated script with image and card placement, voiceover MP3, layers demo, English versions for channels in other languages), and say how to avoid that rejection in future. Use when the user says a channel was rejected, suspended or demonetized for reused, generic/repetitive or unsatisfying/off-putting content, asks for an appeal, an appeal video, an appeal script, or "appeal maker".
 ---
 
 # Appeal maker
@@ -171,6 +171,57 @@ Studio shows two options. They are different strategies; never mix their logic.
 Either way: wrapped in a face-cam open and close, a real person, calm, says they know the rules and
 follow them. Chapter 1 opens by answering the stated policy (Step 5).
 
+## Who does what: the roles map (every policy)
+
+Reviewers ask whether a person stands behind the channel (the "no visible human hand" cause above).
+Answer it head on with a one-page **Who does what** doc and about 15 seconds of the appeal video, for
+every rejection type. It carries most weight on generic / repetitive and unsatisfying / off-putting.
+
+- **A table**, one row per production step from the inventory (choosing the topic, research, the
+  script, revision passes, images or footage, narration, edit, on-screen cards, the check before
+  upload, title and thumbnail, upload, replies to comments), three columns: **a person** (by role: the
+  creator, a writer, an editor), **AI tools** (what kind and what it does: "drafts from our brief",
+  "makes the scene images from our written description of each scene", "the licensed narration
+  voice"), **automation** (what runs with nobody at the wheel: assembling the edit from a shot list,
+  subtitle timing). A step can sit in two columns; say what each one does there.
+- **The record** under the table: for each step a person does, one dated example from a recent
+  episode (a revision in the script's version history, a rejected image and its replacement, a note
+  from the review before upload, the title picked over the other candidates, the upload done by hand).
+  Show one or two of them on screen.
+- **Truth over flattery.** Never shrink the AI column or grow the person's: the reviewer already
+  assumes AI, and the point is clarity, not a better story. A step the person does not really do stays
+  out of their column. If the person's column is thin (one approval at the end), tell the user plainly:
+  it is the same signal the reviewer reads, and a real human step (a review pass, picking among
+  drafts) is a lever in "How to avoid it next time".
+- **This channel only.** A teammate who also works on other channels is described by what they do
+  here (see "Never reveal a multi-channel operation" above).
+- The roles doc is the one-page index of what the bible, the rules doc and the walkthrough show: keep
+  every row consistent with them.
+
+## Reviewers abroad: language and plain words
+
+YouTube does not publish where reviewers sit or which language they work in, so build the kit for a
+reader who may not speak the channel's language, and may not have English as a first language.
+
+- **Channel not in English:**
+  - The appeal video: the creator speaks the language they speak naturally (usually the channel's),
+    and the video gets an uploaded caption track in the other one (English, or the channel's
+    language), written from the appeal script, never auto-translated captions.
+  - Every reviewer doc opens with a short English summary (3 to 5 lines: what the doc is and what it
+    shows); table headers in both languages. The episode scripts and the annotated script stay in the
+    original language (they are the evidence); their summary says so.
+  - Text added on screen (the URL / ID overlay, labels) in both languages, or in English when it is
+    neutral.
+  - The upload description: the four blocks (Step 5) in the channel's language, then the same four
+    blocks in English.
+  - Local references (a historical figure, a regional term, a local event) get a few words of context
+    the first time they appear in each doc.
+  - The translation makes the same claims, never stronger ones: the truth pass (Finish) covers both
+    languages.
+- **Every channel, English ones too:** plain words a non-native reader follows. No internal jargon
+  (slot, rehook, swipe, lint, pass names) and no unexplained acronyms; name each check by what it does
+  ("every image is compared with the line it sits under").
+
 ## How to avoid it next time (part of EVERY appeal reply)
 
 The appeal is the job; this section is a short add-on, and the creator's income matters. The reply
@@ -212,6 +263,9 @@ The levers, by policy (use only what fits the channel's triggers and the chosen 
   mismatched or inconsistent shots.
 - **AI persona on sensitive topics**: a digital host never gives health, legal, money or political
   advice as an expert; keep host channels on non-advice topics.
+- **Every policy:** keep the record of each human step as you work (version history, review notes,
+  rejected drafts, the title picked over others), so the roles map is ready before a review instead of
+  rebuilt after one. It costs no views.
 - Before the next uploads or the reapply, run the Step 0 audit again on the channel (and on any other
   channels on the same AdSense account) and fix what it finds.
 
@@ -236,8 +290,10 @@ Ask once, then reuse the answers for the rest of the session:
 1. Channel URL (only the URL: derive the channel ID yourself, e.g. `yt-dlp --print channel_id
    --playlist-items 1 <channel URL>/videos`, or from the page), the exact rejection reason, which
    options the Studio screen offers, and the deadline. Whether the user runs other monetized channels
-   (related-channel risk).
-2. How an episode is made, step by step, and with what. Common shapes:
+   (related-channel risk). The channel's language (not English: see "Reviewers abroad").
+2. Why the channel exists and who it is for, in the user's own words, one or two sentences (what a
+   viewer gets from it). It opens the appeal (chapter 1) and the bible. Never write it for them.
+3. How an episode is made, step by step, and with what. Common shapes:
    - **Video editor** (Premiere, DaVinci, CapCut, Final Cut): the edit project is the proof.
    - **All-in-one AI video tool** (script in, video out): the tool's project page, its scene list and
      the assets it exported are the proof; screenshots are fine.
@@ -245,11 +301,14 @@ Ask once, then reuse the answers for the rest of the session:
    - **Own automation / render pipeline**: whatever shot list, logs or project files it writes.
    - Who or what writes the script, makes the images / footage, and voices it (human narrator, TTS,
      avatar host). Show only steps that are real.
-3. Then build the inventory as a table: for each layer (channel bible or style notes, variety rules,
+4. Who does each step (a person by role, an AI tool, or automation) and what dated record shows it
+   for a recent episode (the roles map, above). Steps with no record can still be listed when the user
+   confirms them, but never with invented detail.
+5. Then build the inventory as a table: for each layer (channel bible or style notes, variety rules,
    briefs, script, images / footage, image prompts, voiceover, music, subtitles, on-screen cards, edit
    project, final video), whether it exists and where. Missing layers are fine; the appeal shows what
    exists.
-4. For an **unsatisfying or off-putting** rejection, also ask for proof of coherence, if any exists:
+6. For an **unsatisfying or off-putting** rejection, also ask for proof of coherence, if any exists:
    checks that each image matches its line (and images redone after one), reference portraits reused
    for recurring characters, notes from a review pass before upload, and how runtime is decided. Mark
    each check in the inventory as "done" or "not done", and never present a check marked "not done"
@@ -453,6 +512,8 @@ public link.
    doc** (how picture, words and faces are kept together, with the one real example of each check from
    the inventory, and how runtime is decided). Only checks the inventory marks "done"; with none, skip
    the coherence doc and say so to the user.
+7. **Every policy: the Who does what doc** (the roles map: the table and the dated records).
+8. **Channel not in English:** an English summary at the top of every doc above ("Reviewers abroad").
 
 ## Step 3. The annotated script (the strongest single document)
 
@@ -592,12 +653,12 @@ Under 5 minutes in total (YouTube's limit), seven chapters:
 
 | # | Time | Section | Screen |
 |---|---|---|---|
-| 1 | 0:00 | Who I am, channel URL + ID | face cam, URL/ID overlay 20 s (URL within the first 30 s) |
+| 1 | 0:00 | Who I am, why the channel exists, channel URL + ID | face cam, URL/ID overlay 20 s (URL within the first 30 s) |
 | 2 | 0:30 | Two episodes side by side | each watch page, 8 s clip at a named chapter, its episode doc, then the comparison table |
-| 3 | 1:30 | Rules and brief | bible, production rules, walkthrough brief |
-| 4 | 2:10 | The script | annotated script doc: header stats, stop on one [IMAGE] line |
-| 5 | 2:35 | Images, voice, edit | images folder (or the shot frames): the image matching that line + the climax image; 5 s of the MP3; the layers demo (~20 s); card PNGs; the chapters-and-facts cut over the climax chapter |
-| 6 | 4:00 | Disclosure and chapters | a published description (only claim disclosure if it is there) |
+| 3 | 1:30 | Rules, roles and brief | bible, production rules, the Who does what doc (about 15 s, one dated record on screen), walkthrough brief |
+| 4 | 2:25 | The script | annotated script doc: header stats, stop on one [IMAGE] line |
+| 5 | 2:45 | Images, voice, edit | images folder (or the shot frames): the image matching that line + the climax image; 5 s of the MP3; the layers demo (~20 s); card PNGs; the chapters-and-facts cut over the climax chapter |
+| 6 | 4:05 | Disclosure and chapters | a published description (only claim disclosure if it is there) |
 | 7 | 4:20 | Closing | face cam: knows the policies, not a compilation or template, a real viewer comment, thanks |
 
 For a **generic or repetitive** rejection, swap chapter 2 for the range grid (the grid doc plus a few
@@ -620,8 +681,9 @@ story with its own setting, people and ending, and each one teaches real facts o
 niche). Unsatisfying or off-putting: every episode is a complete story with its own characters and a
 real arc, set in real history (or the niche's equivalent) and explained on screen, with picture and
 narration checked against each other (only if the inventory says the creator runs that check; if not,
-drop the clause here and everywhere else, and name a check they do run, or none). Only then the
-one-line description of the channel. Change ONLY that opening; keep the seven-chapter order and do not
+drop the clause here and everywhere else, and name a check they do run, or none). Only then one
+sentence on why the channel exists and who it is for (the user's own words from the inventory), and
+the one-line description of the channel. Change ONLY that opening; keep the seven-chapter order and do not
 reorder the script around the argument.
 
 The Doc opens with a "Before you record" checklist (Step 0 findings as risks, disclosure, tab order,
@@ -631,7 +693,7 @@ first person, never angry at the platform.
 
 Also give the user (in chat) the title for the unlisted appeal video, `<Channel>: How Each Episode Is
 Made`, and its description in exactly this shape, four short blocks, no bullets, nothing about the
-appeal:
+appeal (channel not in English: the four blocks in its language, then the same four in English):
 
 1. `Channel: <url>` / `Channel ID: <id>`
 2. What the channel publishes + "Every story is written for the channel, and each episode has its own
@@ -712,7 +774,8 @@ runtime of the script is under 5 minutes.
 **Truth pass against the inventory.** Re-read every reviewer doc, the appeal script and the upload
 description against the evidence inventory (Setup). Any claim about a check, file or step the
 inventory marks "not done" (or never mentions) is removed before delivery, in every place it appears,
-not only where you first wrote it. Typical slip: "every image is placed under the line it illustrates"
+not only where you first wrote it. The Who does what doc gets the same pass (no step in the person's
+column without the user's confirmation), and so does every translation. Typical slip: "every image is placed under the line it illustrates"
 or "checked against the narration" when the creator said they do not check images.
 
 **No placeholders left.** No doc shown on screen (reviewer docs, annotated script, assets doc) may
@@ -721,7 +784,8 @@ for it or cut the sentence; placeholders belong only in the "Before you record" 
 you only" notes.
 
 Report: the Drive folder link, every doc link (including the Titles and Thumbnails sheet when one was
-made), the media folder, the route and the odds in one line
+made, and the Who does what doc), the media folder, whether the person's column of the roles map is
+thin (say so plainly if it is), the route and the odds in one line
 each, the related-channel hold if it applies, what to check before recording, anything that could
 NOT be shown truthfully (missing disclosure, missing working files), and the "How to avoid this next
 time" section for the rejected policy (this channel's triggers with counts, the forward rules, the
