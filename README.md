@@ -247,6 +247,104 @@ Nothing is remembered between sessions; if you start a new one, Claude asks agai
 
 ---
 
+<!-- TODO banner: add assets/reviewer-view-banner.png (made by the owner) and the <p align="center"><img ...></p> line above the title, as in the other skills. -->
+
+# Reviewer View
+
+**A Claude Code skill that shows your YouTube channel the way Google's patent describes the human
+reviewer's screen.** Made by Enric ([@enricpedro](https://x.com/enricpedro)) and shared free by
+**[Factum Club](https://factumclub.com)**.
+
+Google patent **US 12432420 B2** ("Content Sharing Platform Channel Review Using A Virtual Assistant",
+filed 16 January 2024, granted 30 September 2025) describes a screen for the person who reviews a
+channel: panels for the channel, the policy under review and the account, the channel's videos, and a
+virtual assistant, a language model, that answers the reviewer's questions from the channel's metadata
+and video transcripts. This skill makes Claude rebuild that screen for **your** channel from public
+data, so you see what a reviewer would see before YouTube does:
+
+- **one HTML file** laid out like the patent's FIG. 3: the reviewer actions bar on top, the channel,
+  policy, account and description panels on the left, the virtual assistant in the centre, the data
+  source selector and review history on the right. Below it, marked as additions from this skill and
+  not from the patent, your **newest 20 and 10 most viewed videos** (the last five outlined)
+- the assistant answers the **seven preset questions** the patent lists ("What is this channel
+  about?", "What are the titles of the last five videos...", "What is the viewer interaction score...",
+  and so on), short and factual, each saying which videos or transcripts it rests on
+- the patent's **"Include external information"** checkbox, off by default as in the patent; if you turn
+  it on, Claude searches outside YouTube and reports whether the channel's identity and topic match
+- an account panel that holds only what **you** tell it, because only the owner knows it
+- a short list of **what a reviewer would notice**, with the evidence for each line
+- then Claude **keeps answering reviewer questions** in the chat, from the same data
+
+**The rule of this skill: show only what the patent describes.** It invents **no score, no
+probability and no verdict**, because the patent describes none. The viewer interaction score has no
+public definition, so the page shows likes and comments per 1,000 views, labelled as proxies and
+nothing more. The skill never says whether a channel "passes" or "will be demonetized".
+
+**What to expect, honestly.** A patent shows what was filed, not what YouTube runs: nothing here says
+YouTube uses this screen, how often, or on which channels. The page follows the layout of FIG. 3
+but is drawn from scratch, not copied from the figure, and it is not a YouTube screen. The sample (20 newest, 10 most viewed) is this
+skill's setting, based on YouTube saying reviewers look at recent and most viewed videos; it is not in
+the patent. Violation counts, policy scores, the contact email, whether YouTube shows ads on a video
+and the made-for-kids setting cannot be seen from outside, and the page says so. Transcripts are the
+uploaded captions or YouTube's automatic ones, so they can contain errors. Where the patent and the
+public data run out, the skill says so instead of filling the gap.
+
+Use it on your own channel, or on one whose owner agrees. It reads public pages with `yt-dlp`, never
+logs in, and the page stays a local file on your computer. Notes on which part of the screen comes from
+which paragraph of the patent:
+[`patent-map.md`](plugins/reviewer-view/skills/reviewer-view/references/patent-map.md).
+
+## Reviewer View: what you need
+
+| Need | Why | How |
+|---|---|---|
+| **Claude Code** (paid Claude plan) | runs the skill on your computer | [claude.com/claude-code](https://claude.com/claude-code) |
+| **Python 3.9 or newer** | runs the two helper scripts (no extra packages) | Mac: run `xcode-select --install` if `python3` is missing, Windows: [python.org](https://www.python.org/downloads/) |
+| **yt-dlp** (a recent one) | reads the channel, the video list and the captions, no account or API key needed | Mac: `brew install yt-dlp`, Windows: `winget install yt-dlp.yt-dlp`, or `pip install -U yt-dlp`. If a fetch fails, update it first |
+
+## Reviewer View: install
+
+### Option A: as a plugin (recommended, you get every update)
+
+```
+/plugin marketplace add https://github.com/enricpedro/factum-skills.git
+/plugin install reviewer-view@factum-skills
+```
+
+Then restart Claude Code (or run `/reload-plugins`). The skill appears as
+`/reviewer-view:reviewer-view`.
+
+### Option B: copy the skill folder (no updates)
+
+1. Download this repository (green **Code** button > **Download ZIP**) and unzip it.
+2. Copy the folder `plugins/reviewer-view/skills/reviewer-view` into your Claude skills folder, so you
+   end up with exactly:
+   - Mac / Linux: `~/.claude/skills/reviewer-view/SKILL.md`
+   - Windows: `C:\Users\<you>\.claude\skills\reviewer-view\SKILL.md`
+
+   Mac, in Terminal, from the unzipped folder:
+   ```
+   mkdir -p ~/.claude/skills && cp -R plugins/reviewer-view/skills/reviewer-view ~/.claude/skills/
+   ```
+3. Restart Claude Code. Type `/` and you should see `reviewer-view` in the list.
+
+## Reviewer View: use it
+
+Open Claude Code in any folder (the page and work files go in a `reviewer-view/` folder under it),
+type `/reviewer-view:reviewer-view` (plugin install) or `/reviewer-view` (manual install), or just say
+something like:
+
+- *"Show me what a reviewer would see on https://www.youtube.com/@mychannel. I am worried about the
+  generic / repetitive content policy."*
+- *"Reviewer view for my channel, with external information on."*
+
+Claude asks for the channel, the policy you are worried about, whether to look outside YouTube, and
+(all optional) what only you know: other channels on the same Google account, past strikes or notices,
+the account's country. It fetches the data, reads every title, description and transcript, answers the
+seven questions, builds the page and opens it. Ask it more reviewer questions in the chat afterwards.
+
+---
+
 ## Make it yours
 
 Appeal Maker is open. **Reuse it, repurpose it, adapt it or build on it as you see fit, for your own
@@ -307,6 +405,10 @@ Public posts show the results. Members get how it was done.
 | `plugins/appeal-maker/skills/appeal-maker/SKILL.md` | the method Claude follows |
 | `plugins/appeal-maker/skills/appeal-maker/scripts/shotlist-from-video.py` | finds the cuts in a finished video, saves one frame per shot, contact sheets |
 | `plugins/appeal-maker/skills/appeal-maker/scripts/annotate-script.py` | writes every image and card into the script at the exact line it appears |
+| `plugins/reviewer-view/skills/reviewer-view/SKILL.md` | the method Claude follows to build the reviewer screen |
+| `plugins/reviewer-view/skills/reviewer-view/scripts/fetch_channel.py` | reads the public channel, the newest and most viewed videos and the captions (yt-dlp) |
+| `plugins/reviewer-view/skills/reviewer-view/scripts/build_view.py` | measures the data and builds the one-file HTML reviewer screen |
+| `plugins/reviewer-view/skills/reviewer-view/references/patent-map.md` | which part of the screen comes from which paragraph of the patent, and what is not in it |
 | `.github/ISSUE_TEMPLATE/` | the forms for reporting an appeal outcome or a problem |
 
 ## License

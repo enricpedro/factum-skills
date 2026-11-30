@@ -1,0 +1,12 @@
+{
+  "name": "reviewer-view",
+  "description": "See your YouTube channel the way the human reviewer's screen is described in Google patent US 12432420 B2: channel, policy and account panels, your newest and most viewed videos, and a virtual assistant that answers the patent's seven preset questions from your metadata and transcripts. No score and no verdict, because the patent describes none.",
+  "author": {
+    "name": "Enric (Factum Club)",
+    "url": "https://x.com/enricpedro"
+  },
+  "homepage": "https://factumclub.com",
+  "repository": "https://github.com/enricpedro/factum-skills",
+  "license": "MIT",
+  "keywords": ["youtube", "monetization", "reviewer", "patent", "channel-review", "ypp", "repetitive-content"]
+}
