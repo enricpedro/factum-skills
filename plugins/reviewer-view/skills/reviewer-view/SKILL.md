@@ -83,8 +83,8 @@ Read the `notes` it prints. Anything it could not get (no captions, the Popular 
 fallback used, the About page not read) is a limit: carry it into the answers that depend on it and
 tell the user in the final message.
 
-Without yt-dlp: if a YouTube data connector is connected in this session (for example Algrow, which offers
-channel videos and transcripts), use it to build the same `channel.json` fields; otherwise ask the user
+Without yt-dlp: if a YouTube data connector is connected in this session (one that offers channel videos
+and transcripts), use it to build the same `channel.json` fields; otherwise ask the user
 to paste the video list and, for transcripts, the scripts or captions. Say which route was used.
 
 More transcripts than 5 (`--transcripts 10`) make the transcript-based answers stronger; the default is
