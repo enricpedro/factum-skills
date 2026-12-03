@@ -1,5 +1,7 @@
 # Factum Skills
 
+<p align="center"><img src="assets/factum-skills-banner.png" alt="Factum Skills: Appeal Maker, Reviewer View and AdsPower Check, free Claude Code skills by Factum Club" width="100%"></p>
+
 Free Claude Code skills from **[Factum Club](https://factumclub.com)**, for people who run YouTube
 channels. Made by Enric ([@enricpedro](https://x.com/enricpedro) on X).
 
@@ -259,6 +261,8 @@ Nothing is remembered between sessions; if you start a new one, Claude asks agai
 ---
 
 ## Reviewer View
+
+<p align="center"><img src="assets/reviewer-view-banner.png" alt="Reviewer View, a Claude Code skill by Factum Club" width="100%"></p>
 
 **A Claude Code skill that shows your YouTube channel the way Google's patent describes the human
 reviewer's screen.** Made by Enric ([@enricpedro](https://x.com/enricpedro)) and shared free by
