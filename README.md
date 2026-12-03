@@ -1,6 +1,31 @@
-<p align="center"><img src="assets/appeal-maker-banner.png" alt="Appeal Maker, a Claude Code skill by Factum Club" width="100%"></p>
+# Factum Skills
 
-# Appeal Maker
+Free Claude Code skills from **[Factum Club](https://factumclub.com)**, for people who run YouTube
+channels. Made by Enric ([@enricpedro](https://x.com/enricpedro) on X).
+
+| Skill | Use it when | Install |
+|---|---|---|
+| [**Appeal Maker**](#appeal-maker) | a channel was rejected, suspended or demonetized for reused, generic / repetitive or unsatisfying content, and you want to appeal | `/plugin install appeal-maker@factum-skills` |
+| [**Reviewer View**](#reviewer-view) | you want to see your channel the way Google's patent describes the human reviewer's screen, before YouTube looks at it | `/plugin install reviewer-view@factum-skills` |
+| [**AdsPower Check**](#adspower-check) | you run each channel in its own [AdsPower](https://www.adspower.com/share/factum) profile and want to know the profile looks like one ordinary device before you open it | `/plugin install adspower-check@factum-skills` |
+
+Add the marketplace once (every skill comes from it), inside a Claude Code session:
+
+```
+/plugin marketplace add https://github.com/enricpedro/factum-skills.git
+```
+
+Or from a terminal: `claude plugin marketplace add enricpedro/factum-skills`. Then install the skill
+you want with the command in the table, and restart Claude Code (or run `/reload-plugins`).
+
+**Updates:** run `/plugin marketplace update factum-skills`, or turn on auto-update once: `/plugin` >
+Marketplaces > factum-skills > Enable auto-update.
+
+---
+
+## Appeal Maker
+
+<p align="center"><img src="assets/appeal-maker-banner.png" alt="Appeal Maker, a Claude Code skill by Factum Club" width="100%"></p>
 
 **A Claude Code skill for YouTube monetization appeals.** Made by Enric
 ([@enricpedro](https://x.com/enricpedro)) and shared free by
@@ -44,7 +69,7 @@ has been found yet. For both, the realistic route is a cleaned-up, varied catalo
 It works with any niche and any production method: video editor, AI video tool, human editor or your
 own automation. It never asks you to tell YouTube anything untrue.
 
-## What's new
+### Appeal Maker: what's new
 
 **v1.2.1 (2026-11-26)**
 
@@ -91,9 +116,7 @@ own automation. It never asks you to tell YouTube anything untrue.
 Have more insights, or want to take part in this project? Please reach out on X
 ([@enricpedro](https://x.com/enricpedro)) or open an issue.
 
----
-
-## What you need
+### Appeal Maker: what you need
 
 | Need | Why | How |
 |---|---|---|
@@ -123,31 +146,19 @@ download keeps failing. You can still build the full kit:
 The timeline recording and the voiceover export are your homework: Claude tells you so at the start,
 so you can make them while it builds the docs.
 
+### Appeal Maker: install
 
-## Install
+#### Option A: as a plugin (recommended, you get every update)
 
-### Option A: as a plugin (recommended, you get every update)
-
-In a Claude Code session, run:
+After adding the marketplace (see the top of this page), run in a Claude Code session:
 
 ```
-/plugin marketplace add https://github.com/enricpedro/factum-skills.git
 /plugin install appeal-maker@factum-skills
-```
-
-Or, from a terminal (outside a session):
-
-```
-claude plugin marketplace add enricpedro/factum-skills
-claude plugin install appeal-maker@factum-skills
 ```
 
 Then restart Claude Code (or run `/reload-plugins`). The skill appears as `/appeal-maker:appeal-maker`.
 
-**Updates:** run `/plugin marketplace update factum-skills`, or turn on auto-update once: `/plugin` >
-Marketplaces > factum-skills > Enable auto-update.
-
-### Option B: copy the skill folder (no updates)
+#### Option B: copy the skill folder (no updates)
 
 1. Download this repository (green **Code** button > **Download ZIP**) and unzip it.
 2. Copy the folder `plugins/appeal-maker/skills/appeal-maker` into your Claude skills folder, so you
@@ -161,7 +172,7 @@ Marketplaces > factum-skills > Enable auto-update.
    ```
 3. Restart Claude Code. Type `/` and you should see `appeal-maker` in the list.
 
-## Before you start: get your files ready
+### Appeal Maker: get your files ready
 
 Claude Code reads files straight from your computer. **You do not link or connect any folders**; you
 only need the files on disk and Claude pointed at them.
@@ -193,9 +204,9 @@ with `yt-dlp` (or a YouTube data connector, or a list you paste). If YouTube ans
 you're not a bot", update yt-dlp (`brew upgrade yt-dlp` or `pipx upgrade yt-dlp`) or paste the list.
 Nothing is remembered between sessions; if you start a new one, Claude asks again.
 
-## Use it
+### Appeal Maker: use it
 
-1. Open Claude Code in your appeal folder (see Before you start).
+1. Open Claude Code in your appeal folder (see "get your files ready" above).
 2. Type `/appeal-maker:appeal-maker` (plugin install) or `/appeal-maker` (manual install), or just say
    something like:
    *"My channel was rejected for reused content, make me an appeal."* Plain words trigger it too:
@@ -230,7 +241,7 @@ Nothing is remembered between sessions; if you start a new one, Claude asks agai
 6. Upload the video as **Unlisted** on the same channel (keep it there) and submit its link in the
    YouTube Studio appeal form. Nothing about the appeal goes in its description.
 
-## Tips
+### Appeal Maker: tips
 
 - **Read the checklist first.** A channel name or About that does not match the videos, one title
   formula on every video, or missing AI disclosure can sink an appeal no matter how good the video
@@ -247,9 +258,7 @@ Nothing is remembered between sessions; if you start a new one, Claude asks agai
 
 ---
 
-<!-- TODO banner: add assets/reviewer-view-banner.png (made by the owner) and the <p align="center"><img ...></p> line above the title, as in the other skills. -->
-
-# Reviewer View
+## Reviewer View
 
 **A Claude Code skill that shows your YouTube channel the way Google's patent describes the human
 reviewer's screen.** Made by Enric ([@enricpedro](https://x.com/enricpedro)) and shared free by
@@ -294,7 +303,7 @@ logs in, and the page stays a local file on your computer. Notes on which part o
 which paragraph of the patent:
 [`patent-map.md`](plugins/reviewer-view/skills/reviewer-view/references/patent-map.md).
 
-## Reviewer View: what you need
+### Reviewer View: what you need
 
 | Need | Why | How |
 |---|---|---|
@@ -302,19 +311,19 @@ which paragraph of the patent:
 | **Python 3.9 or newer** | runs the two helper scripts (no extra packages) | Mac: run `xcode-select --install` if `python3` is missing, Windows: [python.org](https://www.python.org/downloads/) |
 | **yt-dlp** (a recent one) | reads the channel, the video list and the captions, no account or API key needed | Mac: `brew install yt-dlp`, Windows: `winget install yt-dlp.yt-dlp`, or `pip install -U yt-dlp`. If a fetch fails, update it first |
 
-## Reviewer View: install
+### Reviewer View: install
 
-### Option A: as a plugin (recommended, you get every update)
+#### Option A: as a plugin (recommended, you get every update)
+
+After adding the marketplace (see the top of this page):
 
 ```
-/plugin marketplace add https://github.com/enricpedro/factum-skills.git
 /plugin install reviewer-view@factum-skills
 ```
-
 Then restart Claude Code (or run `/reload-plugins`). The skill appears as
 `/reviewer-view:reviewer-view`.
 
-### Option B: copy the skill folder (no updates)
+#### Option B: copy the skill folder (no updates)
 
 1. Download this repository (green **Code** button > **Download ZIP**) and unzip it.
 2. Copy the folder `plugins/reviewer-view/skills/reviewer-view` into your Claude skills folder, so you
@@ -328,7 +337,7 @@ Then restart Claude Code (or run `/reload-plugins`). The skill appears as
    ```
 3. Restart Claude Code. Type `/` and you should see `reviewer-view` in the list.
 
-## Reviewer View: use it
+### Reviewer View: use it
 
 Open Claude Code in any folder (the page and work files go in a `reviewer-view/` folder under it),
 type `/reviewer-view:reviewer-view` (plugin install) or `/reviewer-view` (manual install), or just say
@@ -345,19 +354,115 @@ seven questions, builds the page and opens it. Ask it more reviewer questions in
 
 ---
 
+## AdsPower Check
+
+<p align="center"><img src="assets/adspower-check-banner.png" alt="AdsPower Check, a Claude Code skill by Factum Club" width="100%"></p>
+
+**A Claude Code skill that checks an AdsPower browser profile before you open it.** Made by Enric
+([@enricpedro](https://x.com/enricpedro)) and shared free by **[Factum Club](https://factumclub.com)**.
+
+You run each channel (or each client account) in its own [AdsPower](https://www.adspower.com/share/factum) profile behind its own proxy, so
+the accounts stay separate. That only works if every profile looks like one ordinary computer or
+phone. Paste the profile's fingerprint settings and Claude:
+
+- names the **device the profile is meant to be** (for example "Windows desktop, Chrome, NVIDIA card,
+  8 cores") and checks every field against it
+- finds **leaks**: fields left on `Real` that carry whichever computer opens the profile, and a
+  WebRTC setting that shows your real IP
+- finds **contradictions**: a Mac user agent with a Windows graphics card, more RAM than Chrome can
+  report, a 2015 graphics card next to this month's browser, a timezone that does not match the proxy
+- gives **the exact value to paste** for every fix, from a set of consistent Windows, Mac and iPhone
+  presets, grouped as fix first / contradictions / worth changing
+- knows what **not to touch** on a profile that is already signed in (no "New fingerprint", no
+  browser switch), so a fix never turns into a sudden device change
+- optionally keeps a **local register** of your profiles' canvas noise, MAC and device name and warns
+  when two profiles share one
+
+**Your accounts stay yours.** Claude never repeats, saves or looks up your proxy, IP, password, login
+or profile name, never puts them in a web search, and writes nothing to disk unless you say yes to the
+local register (which stores no proxy, IP or account names). The best paste is the **Fingerprint**
+section alone.
+
+**What to expect.** The fingerprint is one part of keeping accounts apart. A flagged proxy IP, one
+login signed in across several profiles, or the same behaviour on every account can link them anyway;
+the skill tells you when one of those applies. It does not help with phone verification, security
+checks, or bringing back an account a platform terminated.
+
+### AdsPower Check: what you need
+
+| Need | Why | How |
+|---|---|---|
+| **Claude Code** (paid Claude plan) | runs the skill | [claude.com/claude-code](https://claude.com/claude-code) |
+| **[AdsPower](https://www.adspower.com/share/factum)** | the profiles being checked | download it from [adspower.com/share/factum](https://www.adspower.com/share/factum); the paste comes from the profile's **Edit** page or the overview panel |
+
+Nothing else: no scripts, no API key, no connection to AdsPower.
+
+### AdsPower Check: install
+
+#### Option A: as a plugin (recommended, you get every update)
+
+After adding the marketplace (see the top of this page):
+
+```
+/plugin install adspower-check@factum-skills
+```
+Then restart Claude Code (or run `/reload-plugins`). The skill appears as
+`/adspower-check:adspower-check`.
+
+#### Option B: copy the skill folder (no updates)
+
+1. Download this repository (green **Code** button > **Download ZIP**) and unzip it.
+2. Copy the folder `plugins/adspower-check/skills/adspower-check` into your Claude skills folder, so
+   you end up with exactly:
+   - Mac / Linux: `~/.claude/skills/adspower-check/SKILL.md`
+   - Windows: `C:\Users\<you>\.claude\skills\adspower-check\SKILL.md`
+
+   Mac, in Terminal, from the unzipped folder:
+   ```
+   mkdir -p ~/.claude/skills && cp -R plugins/adspower-check/skills/adspower-check ~/.claude/skills/
+   ```
+3. Restart Claude Code. Type `/` and you should see `adspower-check` in the list.
+
+### AdsPower Check: use it
+
+1. In AdsPower, open the profile's **Edit** page and copy the **Fingerprint** section (select the
+   text, or take a screenshot). Leave the proxy and account sections out: they are not needed.
+2. In Claude Code, type `/adspower-check:adspower-check` (plugin install) or `/adspower-check` (manual
+   install) and paste it, or just paste it and say *"check this AdsPower profile"*.
+3. Answer the short questions: the proxy's country, the browser (SunBrowser = Chrome, FlowerBrowser =
+   Firefox) if it is not in the paste, and whether the profile is already signed in to an account.
+4. You get one line per change, `Field: current -> new value`. Apply them in AdsPower, then paste the
+   Fingerprint section again: some AdsPower switches reset other fields, and the second check catches it.
+
+Checking several profiles? Paste them one after another in the same session, or say yes to the local
+register, and Claude flags any canvas noise, MAC address or device name two profiles share.
+
+### AdsPower Check: tips
+
+- **Check before the first sign-in.** On a new profile everything can still change. On a signed-in
+  profile, only real leaks are worth a device change.
+- **Press "New fingerprint" once at most**, on a new profile only. Each press redraws values you may
+  already have fixed.
+- **One proxy IP per account, never reused.** Check the IP's reputation from inside the profile (for
+  example ipapi.is) before the first sign-in: a datacenter-flagged IP undoes a clean fingerprint.
+- **Never sign one shared login into several profiles.** That links them no matter how clean each
+  fingerprint is.
+
+---
+
 ## Make it yours
 
-Appeal Maker is open. **Reuse it, repurpose it, adapt it or build on it as you see fit, for your own
+These skills are open. **Reuse them, repurpose them, adapt them or build on them as you see fit, for your own
 channels or for clients, as long as you credit both Enric ([@enricpedro](https://x.com/enricpedro))
 and Factum Club ([factumclub.com](https://factumclub.com))** wherever you share or publish what you
-made from it.
+made from them.
 
-- **Just use it:** install it as a plugin (Option A) and you get every update.
-- **Adapt it to your channel:** copy the skill into `~/.claude/skills/appeal-maker` (Option B) and edit
-  `SKILL.md`: your tools, your production steps, your rules. Claude follows whatever you write there.
+- **Just use them:** install a skill as a plugin (Option A) and you get every update.
+- **Adapt one to your channel:** copy the skill into `~/.claude/skills/<skill-name>` (Option B) and edit
+  its `SKILL.md`: your tools, your production steps, your rules. Claude follows whatever you write there.
 - **Improve it for everyone:** fork this repository, make your change, and open a pull request. Good
   fixes get merged and reach everyone who installed the plugin.
-- **Report an outcome:** won or lost an appeal with it? Open an issue with the **Appeal outcome**
+- **Report an outcome:** won or lost an appeal with Appeal Maker? Open an issue with the **Appeal outcome**
   form. Real outcomes are the most useful contribution: they keep the track record and the odds
   honest.
 
@@ -367,7 +472,7 @@ Three things before you fork or send a pull request:
    public too. Channel names, handles, links and numbers belong in your local copy only.
 2. **Rename the marketplace in your fork.** Change `"name"` in `.claude-plugin/marketplace.json` to
    something other than `factum-skills`, or Claude Code will not let you add both yours and this one.
-3. **Keep the credit line** in `README.md`, `SKILL.md` and the scripts.
+3. **Keep the credit line** in `README.md`, each `SKILL.md` and the scripts.
 
 ---
 
@@ -375,8 +480,8 @@ Three things before you fork or send a pull request:
 
 <p><b>My YouTube network, run in the open.</b><br><i>What's done, not what's promised.</i></p>
 
-This skill comes out of a real operation: a network of YouTube channels run with AI, where
-monetization appeals were won and lost and every lesson went into the method above. **Factum Club** is
+These skills come out of a real operation: a network of YouTube channels run with AI, where
+monetization appeals were won and lost and every lesson went into the methods above. **Factum Club** is
 the paid community where that operation is shared as it happens. It is an operator's logbook, not an
 academy.
 
@@ -385,7 +490,7 @@ What members get:
 - **A weekly report:** the numbers, the decisions and why, one teardown, one piece of the production
   pipeline under the hood, the tests running, the graveyard (what failed and why) and next week's bets.
 - **The archive:** niche research, the script method, the production stack with its cost sheet,
-  launching a channel, monetization appeals (the full walkthrough behind this skill) and turning scripts
+  launching a channel, monetization appeals (the full walkthrough behind Appeal Maker) and turning scripts
   into an ebook.
 - **The members' Discord**, in English and in Spanish (*también en español*).
 - **A founding price for early members**, kept for as long as you stay. The price goes up as the
@@ -409,6 +514,8 @@ Public posts show the results. Members get how it was done.
 | `plugins/reviewer-view/skills/reviewer-view/scripts/fetch_channel.py` | reads the public channel, the newest and most viewed videos and the captions (yt-dlp) |
 | `plugins/reviewer-view/skills/reviewer-view/scripts/build_view.py` | measures the data and builds the one-file HTML reviewer screen |
 | `plugins/reviewer-view/skills/reviewer-view/references/patent-map.md` | which part of the screen comes from which paragraph of the patent, and what is not in it |
+| `plugins/adspower-check/skills/adspower-check/SKILL.md` | the AdsPower profile check Claude follows |
+| `plugins/adspower-check/skills/adspower-check/references/device-presets.md` | consistent Windows, Mac and iPhone values the fixes come from |
 | `.github/ISSUE_TEMPLATE/` | the forms for reporting an appeal outcome or a problem |
 
 ## License
@@ -418,5 +525,3 @@ MIT. Use it, change it, share it, repurpose it, commercially or not, as long as 
 See [LICENSE](LICENSE).
 
 ---
-
-Made by Enric · [x.com/enricpedro](https://x.com/enricpedro) · [factumclub.com](https://factumclub.com)

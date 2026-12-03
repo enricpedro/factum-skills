@@ -15,6 +15,11 @@
       "name": "reviewer-view",
       "source": "./plugins/reviewer-view",
       "description": "See your YouTube channel the way the reviewer's screen is described in Google patent US 12432420 B2: channel, policy and account panels, your newest and most viewed videos, and an assistant that answers the patent's seven questions from your metadata and transcripts. No score, no verdict"
+    },
+    {
+      "name": "adspower-check",
+      "source": "./plugins/adspower-check",
+      "description": "Check an AdsPower profile before you open it: paste the fingerprint, get the exact fields to change so it reads as one ordinary device. Your proxy and logins never leave the chat"
     }
   ]
 }

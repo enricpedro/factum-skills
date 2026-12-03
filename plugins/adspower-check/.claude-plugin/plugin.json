@@ -1,0 +1,20 @@
+{
+  "name": "adspower-check",
+  "version": "1.0.0",
+  "description": "Check an AdsPower browser profile before you open it: paste its fingerprint settings and get the exact fields to change, with paste-ready values, so the profile reads as one ordinary consumer device. Your proxy, IPs and logins never leave the chat.",
+  "author": {
+    "name": "Enric (Factum Club)",
+    "url": "https://x.com/enricpedro"
+  },
+  "homepage": "https://factumclub.com",
+  "repository": "https://github.com/enricpedro/factum-skills",
+  "license": "MIT",
+  "keywords": [
+    "adspower",
+    "browser-fingerprint",
+    "antidetect",
+    "multi-account",
+    "youtube",
+    "channel-management"
+  ]
+}
