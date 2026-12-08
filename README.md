@@ -63,8 +63,8 @@ repetitive content** or for **unsatisfying / off-putting content** (the last two
   production rules that prevent it, and the trade-offs that are yours to decide
 
 **What to expect.** For **reused content** the method is proven: 3 appeals, 3 channels monetized. For
-**generic or repetitive content** appeals rarely win for story and narration channels (ours lost, and
-no public win was found in about 12 cases). For **unsatisfying or off-putting content** no public win
+**generic or repetitive content** appeals rarely win for story and narration channels (ours lost 3 of 3,
+with the creator on camera and with a digital host alike, and no public win was found in about 12 cases). For **unsatisfying or off-putting content** no public win
 has been found yet. For both, the realistic route is a cleaned-up, varied catalogue and a reapply after
 90 days, and the skill tells you so and helps with both. A failed appeal costs you no reapply time.
 
@@ -72,6 +72,22 @@ It works with any niche and any production method: video editor, AI video tool, 
 own automation. It never asks you to tell YouTube anything untrue.
 
 ### Appeal Maker: what's new
+
+**v1.3.0 (2026-12-08)**
+
+- **The newest and the most viewed are always in the appeal.** Reviewers look at those videos whatever
+  the appeal shows, so the appeal checks them first and then uses and explains them. A problem found in
+  one of them comes to you before anything is built (fix it or explain it). It is never quietly swapped
+  for a cleaner episode.
+- **Chapter 1 names the decision and asks for a review** in its first lines, using YouTube's own name
+  for the policy. It then says what a viewer gets from an episode, and story channels add one plain
+  line that the stories are not made to shock or mislead (only when that is true).
+- **New thumbnail step:** the skill asks how you make your thumbnails (any tool, how many options, who
+  picks) and shows the options and the pick for one or two videos. If you make only one, it says so.
+- **Real screen recordings instead of stills:** the layers demo is the timeline actually playing, and
+  any tool shown is opened and recorded. On a Mac, Claude can record it once you grant Screen Recording
+  to your terminal app; otherwise you record it with your own recorder.
+- Track record updated: generic or repetitive is now 0 of 3 for this method.
 
 **v1.2.1 (2026-11-26)**
 

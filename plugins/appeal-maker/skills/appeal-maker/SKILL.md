@@ -18,11 +18,11 @@ install). The two helper scripts are in `<skill dir>/scripts/`.
 |---|---|---|
 | Reused content (story channel, AI images, licensed TTS) | 1 | monetized |
 | Reused content (history channels using public-domain archive photos) | 2 | both monetized |
-| Generic or repetitive content (story channel) | 1 | refused |
+| Generic or repetitive content (story channels) | 3 | all refused (one with the creator on camera, one with a digital host: neither changed the outcome) |
 | Unsatisfying or off-putting content | 0 | no track record yet |
 
-**The reused-content recipe is proven (3 of 3). The same recipe has NOT worked for generic or
-repetitive content.** Public creator reports agree: reused-content appeals on AI story channels often
+**The reused-content recipe is proven (3 of 3). Nothing has worked for generic or repetitive
+content yet (0 of 3)**, whether the creator appeared on camera or a digital host presented it. Public creator reports agree: reused-content appeals on AI story channels often
 win, generic/repetitive appeals on story or narration channels almost never do (0 wins in about 12
 public cases found, Nov 2026). For unsatisfying or off-putting content no documented win was found
 (Nov 2026): treat it like generic or repetitive. Pick the route and the argument by the rejection
@@ -119,6 +119,13 @@ Studio shows two options. They are different strategies; never mix their logic.
 
 ## Which argument per policy
 
+**The newest and the most viewed are always in the appeal.** Reviewers sample the newest and the most
+viewed videos whatever the appeal shows, so the appeal shows and explains those same videos: the 2-3
+newest long uploads and the 2-3 most viewed. Check them first (Step 0: pictures against words at
+random moments, bait titles, near-twins), then use them (in the pair, the grid or the arcs); only the
+remaining slots are picked for range. A problem found in one of them goes to the user as a risk BEFORE
+building (fix it, or show it and explain it); never swap it out quietly for a cleaner episode.
+
 - **Reused content** ("is this material yours?"): everything heard and seen was made for the channel,
   or transformed (archive channels: transformative use, see that section). Two published episodes side
   by side + one episode walked through from brief to finished edit.
@@ -128,7 +135,8 @@ Studio shows two options. They are different strategies; never mix their logic.
   VALUE across the channel:
   1. A **range grid of 8 to 10 published episodes** (a Doc table, plus the watch pages on screen): per
      episode the setting, the central figure, the conflict, the turn, the ending, and the real facts
-     it teaches. Pick the episodes that differ the most; include high performers and recent ones.
+     it teaches. The newest and most viewed are in (rule above); fill the other slots with the
+     episodes that differ the most from them.
   2. **The rules that force difference**: the channel's rotation / variety rules (e.g. a set of story
      slots, each episode differing from the previous few on several named points), as a reviewer-clean
      doc. This answers "is it a template?" with the mechanism, not only examples. If the channel has no
@@ -149,8 +157,10 @@ Studio shows two options. They are different strategies; never mix their logic.
   that the emotion is EARNED and the work is COHERENT:
   1. **Earned emotion, a real arc**: 3 to 4 published episodes summarised as arcs (setup, the
      characters' own choices, the turn, the resolution), showing the story moves by what people decide,
-     not by a staged cruelty or reveal. Pick episodes whose titles name a journey, a place or a real
-     dilemma; keep bait-titled ones off screen and list them to the user as risks.
+     not by a staged cruelty or reveal. The newest and most viewed are in (rule above), even when
+     bait-titled: their arc is explained by the choices the characters make, and the title goes to
+     the user as a risk. Fill any free slot with an episode whose title names a journey, a place or a
+     real dilemma.
   2. **The value layer** (as in generic / repetitive): real facts on screen, counted.
   3. **Coherence as a system**: how the channel keeps picture, words and faces together. One real
      example each, only of what the channel really does: an image checked against the line it sits
@@ -306,8 +316,9 @@ Ask once, then reuse the answers for the rest of the session:
    --playlist-items 1 <channel URL>/videos`, or from the page), the exact rejection reason, which
    options the Studio screen offers, and the deadline. Whether the user runs other monetized channels
    (related-channel risk). The channel's language (not English: see "Reviewers abroad").
-2. Why the channel exists and who it is for, in the user's own words, one or two sentences (what a
-   viewer gets from it). It opens the appeal (chapter 1) and the bible. Never write it for them.
+2. Why the channel exists, who it is for, and what a viewer gets from an episode (what they learn,
+   feel or take away), in the user's own words, one or two sentences each. They open the appeal
+   (chapter 1) and the bible. Never write them for the user.
 3. How an episode is made, step by step, and with what. Common shapes:
    - **Video editor** (Premiere, DaVinci, CapCut, Final Cut): the edit project is the proof.
    - **All-in-one AI video tool** (script in, video out): the tool's project page, its scene list and
@@ -316,14 +327,16 @@ Ask once, then reuse the answers for the rest of the session:
    - **Own automation / render pipeline**: whatever shot list, logs or project files it writes.
    - Who or what writes the script, makes the images / footage, and voices it (human narrator, TTS,
      avatar host). Show only steps that are real.
-4. Who does each step (a person by role, an AI tool, or automation) and what dated record shows it
+4. How the thumbnails are made: the tool (Canva, Photoshop, an AI image tool, by hand), how many
+   options per video, who picks and on what, and where the drafts are kept (Step 4c).
+5. Who does each step (a person by role, an AI tool, or automation) and what dated record shows it
    for a recent episode (the roles map, above). Steps with no record can still be listed when the user
    confirms them, but never with invented detail.
-5. Then build the inventory as a table: for each layer (channel bible or style notes, variety rules,
+6. Then build the inventory as a table: for each layer (channel bible or style notes, variety rules,
    briefs, script, images / footage, image prompts, voiceover, music, subtitles, on-screen cards, edit
    project, final video), whether it exists and where. Missing layers are fine; the appeal shows what
    exists.
-6. For an **unsatisfying or off-putting** rejection, also ask for proof of coherence, if any exists:
+7. For an **unsatisfying or off-putting** rejection, also ask for proof of coherence, if any exists:
    checks that each image matches its line (and images redone after one), reference portraits reused
    for recurring characters, notes from a review pass before upload, and how runtime is decided. Mark
    each check in the inventory as "done" or "not done", and never present a check marked "not done"
@@ -419,7 +432,9 @@ recommending on either route, as a correction:
 - **Random-moment coherence** (how reviewers sample). Pull frames at 6 to 8 random points of the two
   newest long videos and compare each frame with the words heard there (subtitles or a transcript);
   look for faces or clothes that change between shots of the same character, and for a plot that
-  circles to stretch the runtime. Each hit is a risk line; keep those videos out of the appeal.
+  circles to stretch the runtime. Do the same on the 2-3 most viewed. Each hit is a risk line for
+  the user before building (fix or explain); those videos still go in the appeal (the
+  newest-and-most-viewed rule).
 - **AI persona check.** Does any presenter give health, legal, money or political information?
 - **Disclosure.** As in the hard rules.
 
@@ -472,19 +487,21 @@ user applies every change by hand.
 
 List the channel's published videos (most popular first, and newest first).
 
-- **Comparison pair (reused; 2 published):** the reviewer can open them. Pick the two that look MOST
-  different for the niche: different protagonist / subject / era / place / mechanism. Prefer the best
-  performers (the reviewer may already have looked at them). Story channels: different premise
+- **Comparison pair (reused; 2 published):** the reviewer can open them. One is the most viewed and
+  the other the newest (the newest-and-most-viewed rule); if those two are near-twins, keep one and
+  pair it with the episode that looks MOST different for the niche (different protagonist / subject /
+  era / place / mechanism); the one left out still gets its watch page on screen for a few seconds. Story channels: different premise
   engines. Documentary channels: different subjects AND different structure. Host channels: different
   topics and different sets / looks if the channel has them.
-- **Range grid (generic / repetitive; 8 to 10 published):** the most different episodes across the
-  catalogue, including top performers and recent uploads (the reviewer's sample), no near-twins.
-- **Arcs (unsatisfying / off-putting; 3 to 4 published):** episodes whose story moves by the
-  characters' own choices, with titles that name a journey, a place or a real dilemma, and that passed
-  the random-moment coherence check. No bait-titled episode, none with a mismatch found in Step 0.
+- **Range grid (generic / repetitive; 8 to 10 published):** the newest and most viewed first (the
+  reviewer's sample), then the most different episodes across the catalogue, no other near-twins.
+- **Arcs (unsatisfying / off-putting; 3 to 4 published):** the newest and most viewed first, even
+  bait-titled ones (their problems go to the user as risks before building). Free slots go to episodes
+  whose story moves by the characters' own choices, with titles that name a journey, a place or a real
+  dilemma, and that passed the random-moment coherence check.
   **Fewer than 3 clean episodes?** Use the ones you have (even 1 or 2), tell the user plainly that the
   case is weak because the catalogue has few clean stories, and put more weight on the Option 2 framing
-  (fix the catalogue and reapply; the appeal is a cheap extra). Never fill a slot with a borderline
+  (fix the catalogue and reapply; the appeal is a cheap extra). Never fill a free slot with a borderline
   episode (a reveal-driven turn, padding, a repeated scene, a title the video does not deliver) without
   naming the compromise to the user and letting them decide.
 - **Walkthrough episode (1, every policy):** the recent episode with the most layers still on disk
@@ -661,6 +678,30 @@ playing. A kit without it is missing its most convincing proof of work.
   - Animated clips that no longer exist: use their stills and say so.
   - Verify with `export_frame` at a few times next to frames from the finished video, then
     `save_project`.
+- **The demo on screen is a real screen recording of the timeline playing, not stills.** The same
+  goes for every tool the appeal shows in use (the thumbnail file, the editor's project, the AI tool's
+  project page when it can be clicked through): open it and record it, screenshots only where a
+  recording is impossible. Claude can record on a Mac with `screencapture -v -V <seconds> <file>.mov`
+  (or `ffmpeg -f avfoundation -framerate 30 -i "<screen>:none"`) while Premiere plays; this needs Screen
+  Recording permission for the terminal app Claude runs in (System Settings > Privacy & Security >
+  Screen & System Audio Recording, then restart the terminal). Test first with `screencapture -x
+  appeal-work/t.png`: "could not create image from display" means it is not granted. Without it, or
+  on Windows, the user records the screen with their own recorder (QuickTime, OBS, Win+Alt+R) while
+  the timeline plays. Still "how the layers fit together", never "the project I cut this episode in"
+  unless that is true.
+
+## Step 4c. Thumbnails: how they are made (every policy)
+
+Reviewers look at thumbnails, and choosing one is a visible human decision. For one or two of the
+episodes shown, put the options and the pick in a "Thumbnails" folder of the kit and give it about 10
+seconds in chapter 5: "for each video we make N options and I pick one; this one won because ...".
+- Use the user's own answer from the inventory (tool, number of options, who picks and on what) and
+  their real files: drafts, the design file, the final. The design file (a Canva or Photoshop project)
+  opened and recorded on screen is the strongest form.
+- If they make one thumbnail and never compare options, say so plainly and show only the design file
+  and the final; never make options for the appeal and present them as past ones.
+- If an AI image tool made the picture, say so: "the picture is generated from our description; the
+  text, the crop and the pick are ours". The Who does what row "title and thumbnail" says the same.
 
 ## Step 5. The appeal script (the final Doc)
 
@@ -672,7 +713,7 @@ Under 5 minutes in total (YouTube's limit), seven chapters:
 | 2 | 0:30 | Two episodes side by side | each watch page, 8 s clip at a named chapter, its episode doc, then the comparison table |
 | 3 | 1:30 | Rules, roles and brief | bible, production rules, the Who does what doc (about 15 s, one dated record on screen), walkthrough brief |
 | 4 | 2:25 | The script | annotated script doc: header stats, stop on one [IMAGE] line |
-| 5 | 2:45 | Images, voice, edit | images folder (or the shot frames): the image matching that line + the climax image; 5 s of the MP3; the layers demo (~20 s); card PNGs; the chapters-and-facts cut over the climax chapter |
+| 5 | 2:45 | Images, voice, edit, thumbnail | images folder (or the shot frames): the image matching that line + the climax image; 5 s of the MP3; the layers demo (~20 s, a screen recording); card PNGs; the chapters-and-facts cut over the climax chapter; the thumbnail options and the pick (~10 s, Step 4c) |
 | 6 | 4:05 | Disclosure and chapters | a published description (only claim disclosure if it is there) |
 | 7 | 4:20 | Closing | face cam: knows the policies, not a compilation or template, a real viewer comment, thanks |
 
@@ -687,8 +728,10 @@ the reference portrait across scenes, a review finding fixed), and keep the rest
 stays under 5 minutes. The coherence chapter shows only checks the inventory marks "done"; with none,
 leave the chapter out.
 
-**Chapter 1 answers the rejection first.** After the name, the first thing said is why the channel
-does not fall under the rejected policy. Reused: everything heard and seen was made for the channel
+**Chapter 1 names the rejection, then answers it.** After the name and the channel, one plain
+sentence names the decision and the ask, using the policy name YouTube used: "This channel was removed
+from the Partner Program for <the policy>, and I'm asking you to review that decision again." Then the
+first thing argued is why the channel does not fall under the rejected policy. Reused: everything heard and seen was made for the channel
 (research, script, narration, images). Reused on an archive-media channel: everything heard is ours,
 and the public-domain archive photos are transformed (chosen for one line, reframed, animated,
 explained with our own facts, maps and captions). Generic or repetitive: every episode is a different
@@ -697,8 +740,11 @@ niche). Unsatisfying or off-putting: every episode is a complete story with its 
 real arc, set in real history (or the niche's equivalent) and explained on screen, with picture and
 narration checked against each other (only if the inventory says the creator runs that check; if not,
 drop the clause here and everywhere else, and name a check they do run, or none). Only then one
-sentence on why the channel exists and who it is for (the user's own words from the inventory), and
-the one-line description of the channel. Change ONLY that opening; keep the seven-chapter order and do not
+sentence on why the channel exists and who it is for, one on what a viewer gets from an episode (both
+in the user's own words from the inventory), and the one-line description of the channel. **Story and
+fiction channels add one plain line**, only when true (drop it if the titles say otherwise and the user
+has not changed them): "The stories are not made to shock or mislead anyone: each one ends where its
+characters' own choices take it." Change ONLY that opening; keep the seven-chapter order and do not
 reorder the script around the argument.
 
 The Doc opens with a "Before you record" checklist (Step 0 findings as risks, disclosure, tab order,
@@ -799,7 +845,7 @@ for it or cut the sentence; placeholders belong only in the "Before you record" 
 you only" notes.
 
 Report: the Drive folder link, every doc link (including the Titles and Thumbnails sheet when one was
-made, and the Who does what doc), the media folder, whether the person's column of the roles map is
+made, and the Who does what doc), the media folder (with the Thumbnails folder), whether the person's column of the roles map is
 thin (say so plainly if it is), the route and the odds in one line
 each, the related-channel hold if it applies, what to check before recording, anything that could
 NOT be shown truthfully (missing disclosure, missing working files), and the "How to avoid this next
