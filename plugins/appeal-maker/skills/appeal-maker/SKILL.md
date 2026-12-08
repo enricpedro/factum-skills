@@ -24,8 +24,9 @@ install). The two helper scripts are in `<skill dir>/scripts/`.
 **The reused-content recipe is proven (3 of 3). Nothing has worked for generic or repetitive
 content yet (0 of 3)**, whether the creator appeared on camera or a digital host presented it. Public creator reports agree: reused-content appeals on AI story channels often
 win, generic/repetitive appeals on story or narration channels almost never do (0 wins in about 12
-public cases found, Nov 2026). For unsatisfying or off-putting content no documented win was found
-(Nov 2026): treat it like generic or repetitive. Pick the route and the argument by the rejection
+public cases found, Nov 2026). For unsatisfying or off-putting content public wins exist (a creators'
+step-by-step guide from won appeals, Dec 2026; its steps are part of this skill): there the appeal is a
+real route, with the reapply as the backup. Pick the route and the argument by the rejection
 reason, below, before building anything. On a generic or repetitive rejection, tell the user once,
 plainly, that this appeal is really hard to win, and that if theirs succeeds the author would like to
 hear what worked (x.com/enricpedro, or an "Appeal outcome" issue on the GitHub repository). When the user reports an outcome, tell them to add it to this table with one line
@@ -71,8 +72,8 @@ Studio shows two options. They are different strategies; never mix their logic.
     between shots, plots that circle to stretch the runtime. Reviewers find it by sampling random
     moments of a video.
   - The last two causes also drive generic or repetitive rejections.
-- **Odds for "unsatisfying or off-putting"**: no documented win found (Nov 2026). As with generic or
-  repetitive, the reapply after a cleanup is the main route and the appeal a cheap extra.
+- **Odds for "unsatisfying or off-putting"**: public wins exist (Dec 2026). Build the appeal in full;
+  the reapply after a cleanup is the backup if it fails.
 - **What reviewers look at.** They "can't check every video": the main theme, the NEWEST and MOST
   VIEWED videos, the biggest share of watch time, titles, thumbnails, descriptions and the About.
 - **Appeal mechanics.** About 21 days to appeal (7 for a scheduled suspension); decision within 14
@@ -108,9 +109,10 @@ Studio shows two options. They are different strategies; never mix their logic.
   set the "altered or synthetic content" disclosure where it applies, keep uploading varied videos.
 - **Do not open with a menu of routes.** When the user says appeal, build the appeal. Give the odds
   and the related-channel risk once, factually, never to steer them away from appealing.
-- **For generic / repetitive and for unsatisfying / off-putting**, say once that the reapply after a
-  visibly varied, cleaned-up catalogue is the documented winning route and the appeal is a cheap extra
-  (no time cost). Suggest submitting near the
+- **For generic / repetitive**, say once that the reapply after a visibly varied, cleaned-up
+  catalogue is the documented winning route and the appeal is a cheap extra (no time cost). **For
+  unsatisfying / off-putting**, say the appeal is a real route (public wins exist) and the reapply the
+  backup. Suggest submitting near the
   deadline. After a refusal, a live-chat escalation through Creator Support has one documented
   overturn; contacting TeamYouTube otherwise changes nothing.
 - **The honest grid test before an appeal**: open the Videos tab as a stranger and watch 3 videos in a

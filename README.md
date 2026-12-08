@@ -67,9 +67,11 @@ repetitive content** or for **unsatisfying / off-putting content** (the last two
 with the creator on camera and with a digital host alike, and no public win was found in about 12 cases).
 It is really hard to win: **if you have won a generic or repetitive appeal, please reach out**
 ([@enricpedro](https://x.com/enricpedro) on X, or an **Appeal outcome** issue here); what worked for you
-can go into the skill for everyone. For **unsatisfying or off-putting content** no public win
-has been found yet. For both, the realistic route is a cleaned-up, varied catalogue and a reapply after
-90 days, and the skill tells you so and helps with both. A failed appeal costs you no reapply time.
+can go into the skill for everyone. For **unsatisfying or off-putting content** appeals do win: a
+public step-by-step guide from creators who won theirs (Dec 2026) is built into v1.3 (the newest and
+most viewed videos explained, each story's message, the whole making-of on screen). For generic or
+repetitive, the realistic route is a cleaned-up, varied catalogue and a reapply after 90 days; the skill
+tells you so and helps with both. A failed appeal costs you no reapply time.
 
 It works with any niche and any production method: video editor, AI video tool, human editor or your
 own automation. It never asks you to tell YouTube anything untrue.
