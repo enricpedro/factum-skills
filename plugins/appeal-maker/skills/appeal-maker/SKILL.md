@@ -26,7 +26,9 @@ content yet (0 of 3)**, whether the creator appeared on camera or a digital host
 win, generic/repetitive appeals on story or narration channels almost never do (0 wins in about 12
 public cases found, Nov 2026). For unsatisfying or off-putting content no documented win was found
 (Nov 2026): treat it like generic or repetitive. Pick the route and the argument by the rejection
-reason, below, before building anything. When the user reports an outcome, tell them to add it to this table with one line
+reason, below, before building anything. On a generic or repetitive rejection, tell the user once,
+plainly, that this appeal is really hard to win, and that if theirs succeeds the author would like to
+hear what worked (x.com/enricpedro, or an "Appeal outcome" issue on the GitHub repository). When the user reports an outcome, tell them to add it to this table with one line
 on what it teaches.
 
 ## Read the rejection screen first: which option, which policy
@@ -741,8 +743,8 @@ real arc, set in real history (or the niche's equivalent) and explained on scree
 narration checked against each other (only if the inventory says the creator runs that check; if not,
 drop the clause here and everywhere else, and name a check they do run, or none). Only then one
 sentence on why the channel exists and who it is for, one on what a viewer gets from an episode (both
-in the user's own words from the inventory), and the one-line description of the channel. **Story and
-fiction channels add one plain line**, only when true (drop it if the titles say otherwise and the user
+in the user's own words from the inventory), and the one-line description of the channel. **On an
+unsatisfying or off-putting rejection only**, add one plain line, only when true (drop it if the titles say otherwise and the user
 has not changed them): "The stories are not made to shock or mislead anyone: each one ends where its
 characters' own choices take it." Change ONLY that opening; keep the seven-chapter order and do not
 reorder the script around the argument.
