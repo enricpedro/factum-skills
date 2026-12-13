@@ -470,8 +470,10 @@ register, and Claude flags any canvas noise, MAC address or device name two prof
   profile, only real leaks are worth a device change.
 - **Press "New fingerprint" once at most**, on a new profile only. Each press redraws values you may
   already have fixed.
-- **One proxy IP per account, never reused.** Check the IP's reputation from inside the profile (for
-  example ipapi.is) before the first sign-in: a datacenter-flagged IP undoes a clean fingerprint.
+- **One proxy IP per account, never reused.** Check the IP before the first sign-in: a
+  datacenter-flagged IP undoes a clean fingerprint. [Factum Proxy Check](https://www.factumclub.com/en/tools/proxy-check)
+  does it in the browser, free, once a day: YouTube's bot wall, Google sign-in, Reddit, reputation,
+  blocklists and header leaks, with one verdict.
 - **Never sign one shared login into several profiles.** That links them no matter how clean each
   fingerprint is.
 
