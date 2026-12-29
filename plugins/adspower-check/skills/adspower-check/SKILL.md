@@ -63,7 +63,8 @@ The user's proxy and accounts are theirs. A pasted profile often carries more th
 2. **Browser kernel** if not shown: SunBrowser = Chrome, FlowerBrowser = Firefox.
 3. **Is this profile already signed in to an account?** It changes what is safe to edit (see Rules
    for signed-in profiles).
-4. **More than one profile?** If the user is checking several, ask them to paste each one; the
+4. **Which computer will open it: Windows, Mac, or both?** The Fonts setting depends on it.
+5. **More than one profile?** If the user is checking several, ask them to paste each one; the
    cross-profile check needs all of them.
 
 Ask these in one short message. If the user says "just check it", assume an unknown proxy country,
@@ -95,7 +96,7 @@ judge consistency only, and list the location fields as "check against your prox
 | **WebGPU** | `Based on WebGL` | `Real` |
 | **CPU cores / RAM** | a common value for the device (presets file) | `Real`; 1 or 2 cores; RAM above 8 on Chrome (Chrome never reports more than 8, so 16 or 32 is impossible) |
 | **Screen resolution** | a common resolution for the device class | `Real` when the profile is opened on different computers; exotic sizes |
-| **Fonts** | `Default` | a long custom numbered font list |
+| **Fonts** | `Default` when the computer that opens the profile runs the system the profile claims. A Windows profile opened on a Mac: `Custom` with the Windows list in `references/font-check.md` | `Default` on a Windows profile opened on a Mac: the Mac's own fonts show through. Any other custom list |
 | **Device name** | a name in the format that OS really uses (presets file) | `Real`; a random string; a format from another OS |
 | **MAC address** | a random address with a real hardware maker's prefix, unique per profile | a virtual machine prefix: `52:54:00` (QEMU/KVM), `00:0C:29` / `00:50:56` (VMware), `08:00:27` (VirtualBox), `00:15:5D` (Hyper-V); the same full MAC on two profiles |
 | **Port scan protection** | `Enable` | off |
@@ -122,6 +123,13 @@ All of these must describe the same single machine. Check every pair, not just e
 CPU cores and device name; changing OS or kernel regenerates the user agent. After the user applies
 fixes, ask for one fresh paste and check it again.
 
+## Live font check (before the first sign-in)
+
+The settings cannot show this fault, only the open profile can. For a profile nobody has signed in to,
+end the check by giving the user the short console test in `references/font-check.md`: they open the
+profile on the computer that will really use it, paste the test, and send back the one line it prints.
+Fonts of the other system = fix the Fonts setting first, then test again.
+
 ## Rules for signed-in profiles
 
 A profile already used with an account has a history; sites saw its fingerprint before.
@@ -129,6 +137,8 @@ A profile already used with an account has a history; sites saw its fingerprint 
 - **Do not press "New fingerprint"** and do not switch the kernel (SunBrowser <-> FlowerBrowser) or
   the OS on it: the account would suddenly be on a different device. Fix only real leaks (`Real`
   fields, WebRTC) and outright impossibilities, and say that each fix is a one-time device change.
+- Fonts of the opening computer showing through is a real leak, but the custom list is also a one-time
+  device change: say both and let the user decide, one profile at a time.
 - Cosmetic findings on a signed-in profile are listed as "leave it".
 - On a brand-new profile (never signed in) everything can be fixed, and "New fingerprint" may be
   pressed ONCE to draw a fresh base, then check again. Pressing it repeatedly redraws values the user

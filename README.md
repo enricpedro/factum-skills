@@ -457,7 +457,7 @@ Then restart Claude Code (or run `/reload-plugins`). The skill appears as
 2. In Claude Code, type `/adspower-check:adspower-check` (plugin install) or `/adspower-check` (manual
    install) and paste it, or just paste it and say *"check this AdsPower profile"*.
 3. Answer the short questions: the proxy's country, the browser (SunBrowser = Chrome, FlowerBrowser =
-   Firefox) if it is not in the paste, and whether the profile is already signed in to an account.
+   Firefox) if it is not in the paste, which computer will open it (Windows or Mac), and whether the profile is already signed in to an account.
 4. You get one line per change, `Field: current -> new value`. Apply them in AdsPower, then paste the
    Fingerprint section again: some AdsPower switches reset other fields, and the second check catches it.
 
@@ -468,6 +468,9 @@ register, and Claude flags any canvas noise, MAC address or device name two prof
 
 - **Check before the first sign-in.** On a new profile everything can still change. On a signed-in
   profile, only real leaks are worth a device change.
+- **Open a Mac profile on a Mac and a Windows profile on Windows.** A Windows profile opened on a Mac
+  shows the Mac's fonts unless the Fonts setting is changed. The skill gives you the list and a short test
+  to run before the first sign-in.
 - **Press "New fingerprint" once at most**, on a new profile only. Each press redraws values you may
   already have fixed.
 - **One proxy IP per account, never reused.** Check the IP before the first sign-in: a
@@ -545,6 +548,7 @@ Public posts show the results. Members get how it was done.
 | `plugins/reviewer-view/skills/reviewer-view/references/patent-map.md` | which part of the screen comes from which paragraph of the patent, and what is not in it |
 | `plugins/adspower-check/skills/adspower-check/SKILL.md` | the AdsPower profile check Claude follows |
 | `plugins/adspower-check/skills/adspower-check/references/device-presets.md` | consistent Windows, Mac and iPhone values the fixes come from |
+| `plugins/adspower-check/skills/adspower-check/references/font-check.md` | which Fonts setting to use, the Windows font list and the live font test |
 | `.github/ISSUE_TEMPLATE/` | the forms for reporting an appeal outcome or a problem |
 
 ## License

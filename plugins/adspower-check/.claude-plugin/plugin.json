@@ -1,6 +1,6 @@
 {
   "name": "adspower-check",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Check an AdsPower browser profile before you open it: paste its fingerprint settings and get the exact fields to change, with paste-ready values, so the profile reads as one ordinary consumer device. Your proxy, IPs and logins never leave the chat.",
   "author": {
     "name": "Enric (Factum Club)",
